@@ -150,6 +150,17 @@ Averens, T., [Vleminckx, S.]{.me}, Haegdorens, F., Franck, E. *Under review, Jou
 
 :::: {.pub}
 ::: {.pub__meta}
+2026
+:::
+::: {.pub__body}
+[The effect of lighting conditions on video-assessed clinical deterioration compared to live observations using NIPDS: a pilot study.]{.pub__title}
+
+Arntz, A., [Vleminckx, S.]{.me}, Mareen, H., Haegdorens, F. *Under review, BMJ Innovations*.
+:::
+::::
+
+:::: {.pub}
+::: {.pub__meta}
 2025
 :::
 ::: {.pub__body}
@@ -191,17 +202,6 @@ Slootmans, S., Van Bogaert, P., [Vleminckx, S.]{.me}, Franck, E. *Under review*.
 [Gaming self-organised funding: a stylised agent-based model of SOFA.]{.pub__title}
 
 [Vleminckx, S.]{.me}, Willem, L. *In preparation*.
-:::
-::::
-
-:::: {.pub}
-::: {.pub__meta}
-2025
-:::
-::: {.pub__body}
-[The effect of lighting conditions on video-assessed clinical deterioration compared to live observations using NIPDS: a pilot study.]{.pub__title}
-
-Arntz, A., [Vleminckx, S.]{.me}, Mareen, H., Haegdorens, F. *In preparation*.
 :::
 ::::
 
