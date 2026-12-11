@@ -99,7 +99,7 @@ Bachelor in Nursing, **Hogeschool UCLL**
 [Research stay]{.cv-subgroup}
 
 :::: {.cv-entry}
-[2025]{.cv-when}
+[2025 – 2026]{.cv-when}
 
 ::: {.cv-what}
 Visiting researcher, **Erasmus MC DataHub, Rotterdam**
@@ -112,7 +112,7 @@ Visiting researcher, **Erasmus MC DataHub, Rotterdam**
 [2026]{.cv-when}
 
 ::: {.cv-what}
-ESSA and BEHAVE summer schools on agent-based modelling
+ESSA (**James Hutton Institute, Aberdeen**) and Behave (**Universities of Milan and Brescia**) summer schools on agent-based modelling
 :::
 ::::
 
@@ -129,6 +129,16 @@ Summer schools on Bayesian Optimization (**UHasselt**) and Epidemiological Model
 
 ::: {.cv-what}
 AI & Machine Learning for Biomedical Research (**VAIA**, 2024); Python & Data Science (**Codecademy**); Micro Organizational Behaviour (**KU Leuven**); High-Performance Computing (**University of Antwerp**)
+:::
+::::
+
+## Funding
+
+:::: {.cv-entry}
+[2022 – 2026]{.cv-when}
+
+::: {.cv-what}
+**BOF doctoral project** (4 years), Special Research Fund, **University of Antwerp**
 :::
 ::::
 
@@ -169,9 +179,17 @@ AI & Machine Learning for Biomedical Research (**VAIA**, 2024); Python & Data Sc
 ::::
 
 <details class="cv-more">
-<summary>Show all Master's theses supervised (10)</summary>
+<summary>Show all Master's theses supervised (12)</summary>
 
 [Master in Nursing and Midwifery, University of Antwerp]{.cv-subgroup}
+
+:::: {.cv-entry}
+[2026 – 2027]{.cv-when}
+
+::: {.cv-what}
+Rombouts, A.: *Pro-Social Rule Breaking bij Vlaamse verpleegkundigen: morele moed, morele stress en professionele identiteit (SEM)* · Van Vlasselaer, D.: *leiderschap en Pro-Social Rule-Breaking in de zorg*
+:::
+::::
 
 :::: {.cv-entry}
 [2025 – 2026]{.cv-when}
@@ -212,6 +230,14 @@ Goos, M. & Vanuffelen, Z.: *pre-implementatie van BNuT binnen AZ Klina* (Organis
 ## Conferences
 
 :::: {.cv-entry}
+[2026]{.cv-when}
+
+::: {.cv-what}
+Keynote for nursing teachers (Wit-Gele Kruis): *AI, technologie en de verpleegkunde van morgen*
+:::
+::::
+
+:::: {.cv-entry}
 [2025]{.cv-when}
 
 ::: {.cv-what}
@@ -241,7 +267,7 @@ Invited and oral talks (CRIC; EIASM, Barcelona) on a collaboration-intensity met
 [Other]{.cv-when}
 
 ::: {.cv-what}
-A retrieval-augmented **student-query assistant**; a **citation verification tool** for grading; an **agent-based model dashboard** for workforce policy scenarios.
+A **PPE-usage calculator** for the SCEMM-BIO project; a retrieval-augmented **student-query assistant**; a **citation verification tool** for grading; an **agent-based model dashboard** for workforce policy scenarios.
 :::
 ::::
 
@@ -249,6 +275,9 @@ A retrieval-augmented **student-query assistant**; a **citation verification too
 
 **Journals (2024–2026)**
 : International Journal of Nursing Studies Advances, BMC Nursing, International Nursing Review, Journal of Advanced Nursing, Nursing Outlook, Journal of Happiness Studies, BMC Medical Education. Verified on [ORCID / Web of Science](https://orcid.org/0000-0001-9647-4785).
+
+**Grant review (2026)**
+: ZonMw (Netherlands Organisation for Health Research and Development).
 
 **Policy (2025)**
 : External expert, "Pilot study on a new payment system for home nursing" (Van den Heede et al.).
@@ -259,7 +288,7 @@ A retrieval-augmented **student-query assistant**; a **citation verification too
 : Factor analysis, regression, Bayesian and regularised regression, survival analysis, multilevel modelling, uncertainty quantification.
 
 **Programming & data**
-: Python (pandas, NumPy, scikit-learn, PyMC/NumPyro, BoTorch, Mesa), PostgreSQL, R, SPSS, Git; data engineering, agent-based simulation, high-performance computing.
+: Python (pandas, NumPy, scikit-learn, PyMC/NumPyro, BoTorch, Mesa), PostgreSQL, R, NetLogo, SPSS, Git; data engineering, agent-based simulation, high-performance computing.
 
 **Clinical**
 : Nursing workforce analytics, team-composition metrics, emergency and ICU experience.

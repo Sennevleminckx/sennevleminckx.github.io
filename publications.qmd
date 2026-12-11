@@ -185,6 +185,17 @@ Slootmans, S., Van Bogaert, P., [Vleminckx, S.]{.me}, Franck, E. *Under review*.
 
 :::: {.pub}
 ::: {.pub__meta}
+2026
+:::
+::: {.pub__body}
+[Gaming self-organised funding: a stylised agent-based model of SOFA.]{.pub__title}
+
+[Vleminckx, S.]{.me}, Willem, L. *In preparation*.
+:::
+::::
+
+:::: {.pub}
+::: {.pub__meta}
 2025
 :::
 ::: {.pub__body}
